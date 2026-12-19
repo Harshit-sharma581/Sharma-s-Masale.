@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sharma's Masale - Order Now</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🌶️ Sharma's Masale</div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home Page</a></li>
+                <li><a href="index.html">Index Page (Menu)</a></li>
+                <li><a href="about.html">Know More / About</a></li>
+                <li><a href="order.html" class="active">Order Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Order Dishes, Breads & Fresh Masalas</h1>
+        <p class="subtitle">Select any item from our full menu below to add it to your shopping cart.</p>
+
+        <h2 class="section-title">🍛 Hot Kitchen Dishes</h2>
+        <div class="grid">
+            <div class="card">
+                <div>
+                    <img class="card-img" src="https://wikimedia.org" alt="Chhole Bhature">
+                    <span class="badge">🔥 Bestseller</span>
+                    <h3>Chhole Bhature (1 Plate)</h3>
+                    <p>2 fluffy bhature with spicy Amritsari chhole.</p>
+                    <div class="price">₹140</div>
+                </div>
+                <button class="btn" onclick="addToCart('Chhole Bhature (1 Plate)', 140)">+ Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <div>
+                    <img class="card-img" src="https://wikimedia.org" alt="Shahi Paneer">
+                    <span class="badge">🔥 Bestseller</span>
+                    <h3>Shahi Paneer (Full)</h3>
+                    <p>Rich cashew-tomato gravy with soft paneer.</p>
+                    <div class="price">₹220</div>
+                </div>
+                <button class="btn" onclick="addToCart('Shahi Paneer (Full)', 220)">+ Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <div>
+                    <img class="card-img" src="https://wikimedia.org" alt="Dal Makhani">
+                    <h3>Dal Makhani (Full)</h3>
+                    <p>Slow-cooked black lentils with butter and cream.</p>
+                    <div class="price">₹190</div>
+                </div>
+                <button class="btn" onclick="addToCart('Dal Makhani (Full)', 190)">+ Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <div>
+                    <img class="card-img" src="https://wikimedia.org" alt="Kadhai Paneer">
+                    <h3>Kadhai Paneer (Full)</h3>
+                    <p>Paneer tossed with bell peppers and crushed spices.</p>
+                    <div class="price">₹210</div>
+                </div>
+                <button class="btn" onclick="addToCart('Kadhai Paneer (Full)', 210)">+ Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <div>
+                    <img class="card-img" src="https://wikimedia.org" alt="Rajma Chawal">
+                    <h3>Punjabi Rajma Chawal</h3>
+                    <p>Homestyle red kidney bean curry with basmati rice.</p>
+                    <div class="price">₹130</div>
+                </div>
+                <button class="btn" onclick="addToCart('Punjabi Rajma Chawal', 130)">+ Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <div>
+                    <img class="card-img" src="https://wikimedia.org" alt="Subz Dum Biryani">
+                    <h3>Subz Dum Biryani</h3>
+                    <p>Fragrant vegetable biryani served with raita.</p>
+                    <div class="price">₹180</div>
+                </div>
+                <button class="btn" onclick="addToCart('Subz Dum Biryani', 180)">+ Add to Cart</button>
+            </div>
+        </div>
+
+        <h2 class="section-title">🫓 Breads & Beverages</h2>
+        <div class="grid">
+            <div class="card">
+                <div>
+                    <h3>Butter Naan (2 Pcs)</h3>
+                    <p>Soft tandoori flatbread brushed with white butter.</p>
+                    <div class="price">₹70</div>
+                </div>
+                <button class="btn" onclick="addToCart('Butter Naan (2 Pcs)', 70)">+ Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Amritsari Aloo Kulcha</h3>
+                    <p>Stuffed potato and spice tandoori kulcha.</p>
+                    <div class="price">₹85</div>
+                </div>
+                <button class="btn" onclick="addToCart('Amritsari Aloo Kulcha', 85)">+ Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Patiala Sweet Lassi</h3>
+                    <p>Thick churned yogurt drink topped with malai.</p>
+                    <div class="price">₹75</div>
+                </div>
+                <button class="btn" onclick="addToCart('Patiala Sweet Lassi', 75)">+ Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Masala Chaas</h3>
+                    <p>Refreshing spiced buttermilk with roasted cumin.</p>
+                    <div class="price">₹45</div>
+                </div>
+                <button class="btn" onclick="addToCart('Masala Chaas', 45)">+ Add to Cart</button>
+            </div>
+        </div>
+        <h2 class="section-title">🌶️ Pure Stone-Ground Masalas</h2>
+        <div class="grid">
+            <div class="card">
+                <div>
+                    <img class="card-img" src="https://unsplash.com" alt="Shahi Garam Masala">
+                    <h3>Shahi Garam Masala (250g)</h3>
+                    <p>Signature 18-spice aromatic blend.</p>
+                    <div class="price">₹180</div>
+                </div>
+                <button class="btn" onclick="addToCart('Shahi Garam Masala (250g)', 180)">+ Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <div>
+                    <img class="card-img" src="https://unsplash.com" alt="Amritsari Chole Masala">
+                    <h3>Amritsari Chole Masala (200g)</h3>
+                    <p>Tangy Punjabi chickpea spice mix.</p>
+                    <div class="price">₹130</div>
+                </div>
+                <button class="btn" onclick="addToCart('Amritsari Chole Masala (200g)', 130)">+ Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Kashmiri Lal Mirch (250g)</h3>
+                    <p>Bright red colour, mild heat.</p>
+                    <div class="price">₹150</div>
+                </div>
+                <button class="btn" onclick="addToCart('Kashmiri Lal Mirch (250g)', 150)">+ Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Salem Haldi Powder (250g)</h3>
+                    <p>Pure high-curcumin turmeric.</p>
+                    <div class="price">₹110</div>
+                </div>
+                <button class="btn" onclick="addToCart('Salem Haldi Powder (250g)', 110)">+ Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Paneer Butter Masala Mix (200g)</h3>
+                    <p>Creamy and rich gravy spice blend.</p>
+                    <div class="price">₹145</div>
+                </div>
+                <button class="btn" onclick="addToCart('Paneer Butter Masala Mix (200g)', 145)">+ Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Roasted Dhaniya Powder (250g)</h3>
+                    <p>Freshly ground coriander powder.</p>
+                    <div class="price">₹95</div>
+                </div>
+                <button class="btn" onclick="addToCart('Roasted Dhaniya Powder (250g)', 95)">+ Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Special Chai Masala (100g)</h3>
+                    <p>Cardamom, ginger and clove tea blend.</p>
+                    <div class="price">₹120</div>
+                </div>
+                <button class="btn" onclick="addToCart('Special Chai Masala (100g)', 120)">+ Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Complete Masala Combo Box</h3>
+                    <p>Pack of 5 essential everyday masalas.</p>
+                    <div class="price">₹599</div>
+                </div>
+                <button class="btn" onclick="addToCart('Complete Masala Combo Box', 599)">+ Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Shopping Cart Box -->
+        <div class="cart-box">
+            <h2>🛒 Your Shopping Cart</h2>
+            <div id="cartItems">
+                <p style="color: #666;">Your cart is currently empty. Add items from the menu above!</p>
+            </div>
+            <h3 style="margin-top: 15px;">Total Amount: ₹<span id="totalPrice">0</span></h3>
+            <div style="margin-top: 15px;">
+                <button class="btn" onclick="checkout()">Place Order</button>
+                <button class="btn btn-secondary" onclick="clearCart()" style="margin-left: 10px;">Clear Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Sharma's Masale | Owner: Harshit Sharma | Delhi, India</p>
+    </footer>
+
+    <script>
+        let cart = [];
+
+        function addToCart(name, price) {
+            cart.push({ name, price });
+            renderCart();
+        }
+
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            renderCart();
+        }
+
+        function clearCart() {
+            cart = [];
+            renderCart();
+        }
+
+        function renderCart() {
+            const cartContainer = document.getElementById('cartItems');
+            const totalSpan = document.getElementById('totalPrice');
+
+            if (cart.length === 0) {
+                cartContainer.innerHTML = '<p style="color: #666;">Your cart is currently empty. Add items from the menu above!</p>';
+                totalSpan.innerText = '0';
+                return;
+            }
+
+            let html = '';
+            let total = 0;
+
+            cart.forEach((item, index) => {
+                total += item.price;
+                html += '<div class="cart-item">' +
+                            '<span><strong>' + item.name + '</strong> - ₹' + item.price + '</span>' +
+                            '<button style="background: #DC2626; color: white; border: none; padding: 3px 8px; border-radius: 4px; cursor: pointer;" onclick="removeFromCart(' + index + ')">Remove</button>' +
+                        '</div>';
+            });
+
+            cartContainer.innerHTML = html;
+            totalSpan.innerText = total;
+        }
+
+        function checkout() {
+            if (cart.length === 0) {
+                alert('Please add at least one item to your cart before ordering!');
+            } else {
+                const total = document.getElementById('totalPrice').innerText;
+                alert('Thank you for ordering from Sharma\'s Masale! Your order of ₹' + total + ' has been received.');
+                clearCart();
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sharma's Masale - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🌶️ Sharma's Masale</div>
+        <nav>
+            <ul>
+                <li><a href="home.html" class="active">Home Page</a></li>
+                <li><a href="index.html">Index Page (Menu)</a></li>
+                <li><a href="about.html">Know More / About</a></li>
+                <li><a href="order.html">Order Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Automatic Welcome Pop-up -->
+    <div id="welcomeModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('welcomeModal')">&times;</span>
+            <h2>🎉 Welcome to Sharma's Masale!</h2>
+            <p style="margin: 15px 0;">Get <strong>15% OFF</strong> on your first order! Try our bestselling <strong>Chhole Bhature</strong>, <strong>Shahi Paneer</strong>, and freshly stone-ground spices.</p>
+            <button class="btn" onclick="closeModal('welcomeModal')">Explore Menu</button>
+        </div>
+    </div>
+
+    <!-- Quick Dish/Spice Preview Pop-up with Photo -->
+    <div id="previewModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('previewModal')">&times;</span>
+            <h2 id="modalTitle">Item Name</h2>
+            <img id="modalImg" class="modal-img" src="" alt="Food Preview">
+            <p id="modalDesc" style="margin: 10px 0;">Description</p>
+            <p id="modalPrice" class="price">₹0</p>
+            <a href="order.html" class="btn">Go to Order Page</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="hero">
+            <h1>Asli Swad, Ghar Ki Yaad</h1>
+            <p>Welcome to Sharma's Masale. We bring you handpicked, chemical-free, and freshly ground spices alongside our signature North Indian delicacies.</p>
+            <a href="index.html" class="btn">View Full Menu</a>
+            <a href="about.html" class="btn btn-secondary" style="margin-left: 10px;">Know More</a>
+        </div>
+
+        <h2>🔥 Frequently Selling Dishes & Masalas</h2>
+        <p class="subtitle">Click "Quick Pop-up View" on any bestseller to inspect its photo, ingredients, and details.</p>
+
+        <div class="grid">
+            <div class="card">
+                <div>
+                    <img class="card-img" src="https://wikimedia.org" alt="Chhole Bhature">
+                    <span class="badge">⭐ #1 Dish Bestseller</span>
+                    <h3>Chhole Bhature</h3>
+                    <p>Fluffy, golden bhature served with spicy, tangy Amritsari chhole cooked in our signature masala.</p>
+                    <div class="price">₹140 / Plate</div>
+                </div>
+                <button class="btn" onclick="openPreview('Chhole Bhature', 'Prepared using Sharma\'s special Amritsari Chole Masala, slow-cooked chickpeas, crispy bhature, pickled carrots, and mint chutney.', '₹140', 'https://wikimedia.org')">Quick Pop-up View</button>
+            </div>
+
+            <div class="card">
+                <div>
+                    <img class="card-img" src="https://wikimedia.org" alt="Shahi Paneer">
+                    <span class="badge">⭐ Royal Bestseller</span>
+                    <h3>Shahi Paneer</h3>
+                    <p>Soft malai paneer cubes simmered in a rich, aromatic tomato-cashew gravy infused with our Shahi Garam Masala.</p>
+                    <div class="price">₹220 / Full</div>
+                </div>
+                <button class="btn" onclick="openPreview('Shahi Paneer', 'Velvety gravy seasoned with Sharma\'s Shahi Garam Masala, Kashmiri Lal Mirch, saffron strands, and fresh cream.', '₹220', 'https://wikimedia.org')">Quick Pop-up View</button>
+            </div>
+
+            <div class="card">
+                <div>
+                    <img class="card-img" src="https://unsplash.com" alt="Shahi Garam Masala">
+                    <span class="badge">⭐ #1 Spice Bestseller</span>
+                    <h3>Shahi Garam Masala</h3>
+                    <p>Our flagship 18-spice secret family recipe.</p>
+                    <div class="price">₹180 / 250g</div>
+                </div>
+                <button class="btn" onclick="openPreview('Shahi Garam Masala', 'Made with 18 whole spices including green & black cardamom, star anise, mace, and cinnamon. Ideal for Dal Makhani, curries, and biryani.', '₹180', 'https://unsplash.com')">Quick Pop-up View</button>
+            </div>
+
+            <div class="card">
+                <div>
+                    <img class="card-img" src="https://unsplash.com" alt="Amritsari Chole Masala">
+                    <span class="badge">⭐ Customer Favourite</span>
+                    <h3>Amritsari Chole Masala</h3>
+                    <p>Authentic Punjabi street-style taste at home.</p>
+                    <div class="price">₹130 / 200g</div>
+                </div>
+                <button class="btn" onclick="openPreview('Amritsari Chole Masala', 'Blended with roasted cumin, anardana, black pepper, and dry ginger. Gives chole a dark, rich, tangy flavour.', '₹130', 'https://unsplash.com')">Quick Pop-up View</button>
+            </div>
+        </div>
+
+        <div style="margin-top: 40px; text-align: center;">
+            <h2>Quick Menu Highlight</h2>
+            <p style="margin: 10px 0 20px;">From everyday Haldi & Mirch to hot Chhole Bhature and Shahi Paneer, check out our complete catalogue.</p>
+            <button class="btn btn-secondary" onclick="openPreview('Complete Masala Combo Box', 'Includes Shahi Garam Masala, Kashmiri Mirch, Salem Haldi, Roasted Dhaniya, and Chole Masala at a special combo price!', '₹599', 'https://unsplash.com')">Open Combo Offer Pop-up</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Sharma's Masale | Founded by Harshit Sharma</p>
+    </footer>
+
+    <script>
+        window.onload = function() {
+            setTimeout(function() {
+                document.getElementById('welcomeModal').style.display = 'flex';
+            }, 800);
+        };
+
+        function openPreview(title, desc, price, imgUrl) {
+            document.getElementById('modalTitle').innerText = title;
+            document.getElementById('modalDesc').innerText = desc;
+            document.getElementById('modalPrice').innerText = price;
+            document.getElementById('modalImg').src = imgUrl;
+            document.getElementById('previewModal').style.display = 'flex';
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).style.display = 'none';
+        }
+    </script>
+
+</body>
+</html>
